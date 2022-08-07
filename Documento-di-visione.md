@@ -29,7 +29,7 @@ Le varie sezioni della wiki conterranno i documenti previsti dal modello a spira
 In particolare i vari documenti che saranno redatti nelle fasi di _pianificazione_ e _analisi dei rischi_ saranno suddivisi in capitoli, ciascuno intitolato con il numero dell'iterazione in cui viene redatto.
 
 ### Codice e test
-Il codice sviluppato sarà disponibile nella sezione "__<> CODE__" del progetto, insieme ai relativi test di unità.
+Il codice sviluppato sarà disponibile nella sezione [__<> CODE__](https://github.com/omismone/strapizzami) del progetto, insieme ai relativi test di unità.
 
 
 
