@@ -1,1 +1,1 @@
-[DOCUMENTO DI VISIONE](https://github.com/omismone/strapizzami/wiki#documento-di-visione)
+[Documento di visione](https://github.com/omismone/strapizzami/wiki#documento-di-visione)
