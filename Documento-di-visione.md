@@ -12,17 +12,17 @@ Inoltre essa dovrà comprendere un ulteriore piattaforma, la quale permetterà a
 - modificare le informazioni del ristorante.
 - comunicare avvisi e news ai clienti.
 
-###### _ulteriori specifiche saranno valutate nelle future pianificazioni._
+_ulteriori specifiche saranno valutate nelle future pianificazioni._
 ## Struttura del progetto
 
 Il progetto seguirà il modello di processo software __a spirale__, saranno quindi svolti, diverse volte, i cicli di:
-1. #### __pianificazione__
-1. #### __sviluppo__
-1. #### __test__
+1. __pianificazione__
+1. __sviluppo__
+1. __test__
 
 In particolare sono previste, già dal principio, due iterazioni distinte: una per specifica sopracitata.
 
-###### è stata volutamente tolta la fase di _analisi dei rischi_, in quanto non si prevedono vincoli di costi e tempo per questo progetto.
+__è stata volutamente tolta la fase di _analisi dei rischi_, in quanto non si prevedono vincoli di costi e tempo per questo progetto.__
 
 ##### 1) Pianificazione
 Le varie sezioni della [__WIKI__](https://github.com/omismone/strapizzami/wiki) conterranno i documenti che saranno redatti durante la fase di pianificazione.
