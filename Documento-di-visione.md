@@ -22,13 +22,12 @@ Il progetto seguirà il modello di processo software __a spirale__, saranno quin
 
 In particolare sono previste, già dal principio, due iterazioni distinte: una per specifica sopracitata.
 
-__è stata volutamente tolta la fase di _analisi dei rischi_, in quanto non si prevedono vincoli di costi e tempo per questo progetto.__
+__(è stata volutamente tolta la fase di _analisi dei rischi_, in quanto non si prevedono vincoli di costi e tempo per questo progetto)__  
 
-##### 1) Pianificazione
+__1 pianificazione__  
 Le varie sezioni della [__WIKI__](https://github.com/omismone/strapizzami/wiki) conterranno i documenti che saranno redatti durante la fase di pianificazione.
-Più nello specifico: i vari documenti saranno suddivisi in capitoli, ciascuno intitolato con il numero dell'iterazione in cui viene definito.
-
+Più nello specifico: i vari documenti saranno suddivisi in capitoli, ciascuno intitolato con il numero dell'iterazione in cui viene definito.  
 Si prenderà inoltre spunto dal modello __UP__, ci saranno sezioni dedicate all'analisi dei requisiti, casi d'uso e diagrammi in notazione __UML__.
 
-##### 2-3) Sviluppo e test
+__2-3 sviluppo e test__  
 Il codice sviluppato sarà disponibile nella sezione [__CODE__](https://github.com/omismone/strapizzami) del progetto, insieme ai relativi test di unità.
