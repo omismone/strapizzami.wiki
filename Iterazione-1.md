@@ -40,4 +40,7 @@ Il sistema recupera le informazioni e le restituisce: presumibilmente _immagini 
 - __[scenario alternativo dei 3 casi precedenti]__  
 Il dispositivo del cliente richiede le informazioni.  
 Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un messaggio di errore al cliente, specificando se possibile, i motivi del disguido.  
+
+![ ](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
+
 ---
