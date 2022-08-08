@@ -14,9 +14,10 @@
 
 ### Requisiti non funzionali: 
 
-1. Il sistema di persistenza dei dati deve consentire l'accesso ad essi tramite diverse implementazioni della piattaforma, per esempio: applicazioni web, app mobile. __Non__ deve essere usato un sistema di persistenza che obblighi la duplicazione dello stesso nel caso di uno sviluppo di una nuova piattaforma per il ristorante.
+1. Il sistema di persistenza deve essere accessibile dalla maggior parte delle tecnologie in commercio, in particolare da applicazioni web e applicazioni mobile. __Non__ deve essere necessario implementare più di 1 sistema di archiviazione dei dati.
 
 ### Requisiti da prendere il considerazione in futuro:
+- Il sistema deve permettere al manager di pubblicare le news.
 - Il sistema deve poter inviare al cliente comunicazioni ed avvisi relativi alle news, attraverso e-mail, sms o altri tipi di notifiche.
 - Il sistema deve permettere al cliente di richiedere la prenotazione di un tavolo.
 - Il sistema deve permettere al manager di confermare la prenotazione.
