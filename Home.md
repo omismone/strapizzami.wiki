@@ -1,3 +1,3 @@
-## [Documento di visione](https://github.com/omismone/strapizzami/wiki/Documento-di-visione)
+## [Documento di visione](https://github.com/omismone/strapizzami/wiki/Documento-di-visione) 👀   
 
-## [Iterazione 1](https://github.com/omismone/strapizzami/wiki/Iterazione-1)
+## [Iterazione 1](https://github.com/omismone/strapizzami/wiki/Iterazione-1) 1️⃣   
