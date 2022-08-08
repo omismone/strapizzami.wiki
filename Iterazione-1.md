@@ -30,16 +30,16 @@
 ## Analisi dei principali casi d'uso
 1. __[formato breve]__  
 Il dispositivo del _cliente_ richiede il _menù_.  
-Il _sistema_ recupera le informazioni di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento), quali: _nome, prezzo, descrizione_ ed _etichetta del possibile surgelamento_.  
+Il _sistema_ recupera le _informazioni_ di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento), quali: nome, prezzo, descrizione ed etichetta del possibile surgelamento.  
 1. __[formato breve]__  
-Il dispositivo del cliente richiede le informazioni del _locale_.  
-Il sistema recupera le informazioni e restituisce: _orario_, _costi di consegna_, _numero di telefono_ e _indirizzo del locale_.
+Il dispositivo del cliente richiede le _informazioni del locale_.  
+Il sistema recupera le informazioni e restituisce: orario, costi di consegna, numero di telefono e indirizzo del locale.
 1. __[formato breve]__  
 Il dispositivo del cliente richiede le _news_.  
-Il sistema recupera le informazioni e le restituisce: presumibilmente _immagini e/o testo_.  
+Il sistema recupera le informazioni e le restituisce: presumibilmente immagini e/o testo.  
 - __[scenario alternativo dei 3 casi precedenti]__  
 Il dispositivo del cliente richiede le informazioni.  
-Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un messaggio di errore al cliente, specificando se possibile, i motivi del disguido.  
+Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un _messaggio di errore_ al cliente, specificando, se possibile, i motivi del disguido.  
 
 ![ ](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
 
