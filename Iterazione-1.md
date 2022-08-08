@@ -23,6 +23,7 @@
 
 ---
 ## Stakeholders
+![ ](https://github.com/omismone/strapizzami/blob/main/doc/assets/stakeholdersCiclo1.svg)
 
 
 ---
