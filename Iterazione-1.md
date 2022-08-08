@@ -24,7 +24,7 @@
 
 ---
 ## Stakeholders
-![ ](https://github.com/omismone/strapizzami/blob/main/doc/assets/stakeholdersCiclo1.svg)
+![stakeholders illustration](https://github.com/omismone/strapizzami/blob/main/doc/assets/stakeholdersCiclo1.svg)
 
 ---
 ## Analisi dei principali casi d'uso
@@ -32,8 +32,8 @@
 Il dispositivo del _cliente_ richiede il _menù_.  
 Il _sistema_ recupera le _informazioni_ di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento), quali: nome, prezzo, descrizione ed etichetta del possibile surgelamento.  
 1. __[formato breve]__  
-Il dispositivo del cliente richiede le _informazioni del locale_.  
-Il sistema recupera le informazioni e restituisce: orario, costi di consegna, numero di telefono e indirizzo del locale.
+Il dispositivo del cliente richiede le informazioni del _locale_.  
+Il sistema recupera le informazioni e restituisce: orario, costi di consegna, numero di telefono e indirizzo.
 1. __[formato breve]__  
 Il dispositivo del cliente richiede le _news_.  
 Il sistema recupera le informazioni e le restituisce: presumibilmente immagini e/o testo.  
@@ -41,6 +41,22 @@ Il sistema recupera le informazioni e le restituisce: presumibilmente immagini e
 Il dispositivo del cliente richiede le informazioni.  
 Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un _messaggio di errore_ al cliente, specificando, se possibile, i motivi del disguido.  
 
-![ ](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
+![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
+---
+
+## Progettazione  
+### Modello del dominio  
+  
+ Durante la stesura dei casi d'uso sono stati evidenziati gli elementi di spicco, candidati a diventare oggetti del dominio:  
+- cliente
+- menù
+- sistema (va trovato un nome adeguato e più specifico!)
+- alimento
+- locale
+- news
+- messaggio di errore
+
+### Diagramma del dominio
 
 ---
+
