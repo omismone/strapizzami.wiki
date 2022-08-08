@@ -1,0 +1,1 @@
+## [Documento di visione](https://github.com/omismone/strapizzami/wiki/Documento-di-visione)
