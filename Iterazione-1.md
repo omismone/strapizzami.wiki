@@ -30,7 +30,11 @@
 ## Analisi dei principali casi d'uso
 1. __[formato breve]__  
 Il dispositivo del _cliente_ richiede il _menù_.  
-Il sistema recupera le _informazioni_ di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento), quali: nome, prezzo, descrizione ed etichetta del possibile surgelamento.  
+Il sistema recupera le informazioni di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento).  
+Un alimento può essere: una _pizza_, una generica _pietanza_ o una _bevanda_.  
+Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato.  
+Per la generica pietanza: nome, descrizione e prezzo.  
+Per le bevande: nome, formato, quantità e prezzo.   
 1. __[formato breve]__  
 Il dispositivo del cliente richiede le informazioni del _locale_.  
 Il sistema recupera le informazioni e restituisce: orario, costi di consegna, numero di telefono e indirizzo.
@@ -51,14 +55,18 @@ Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire 
 - cliente
 - menù
 - alimento
+- pizza
+- ingrediente
+- bevanda
+- pietanza
 - locale
 - news
 - messaggio di errore
 
 ### Considerazioni
-Il cliente è uno stakeholder del sistema, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
+Il cliente è uno stakeholder, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
 Il messaggio di errore è lo scenario alternativo dei 3 casi d'uso, la sua implementazione verrà gestita in fase di sviluppo, insieme alle altre eventuali eccezioni che si verificheranno.  
-Rimangono allora: locale, menù, alimento e news.  
+Rimangono allora: locale, news, menù, alimento, pizza, ingrediente, pietanza, bevanda.  
 E' ragionevole pensare di memorizzare questo tipo di informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione:
 
 ### Diagramma del dominio
