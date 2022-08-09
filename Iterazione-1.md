@@ -51,17 +51,7 @@ Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire 
 ## Progettazione  
 ### Modello del dominio  
   
- Durante la stesura dei casi d'uso sono stati evidenziati gli elementi di spicco, candidati a diventare oggetti del dominio:  
-- cliente
-- menù
-- alimento
-- pizza
-- ingrediente
-- bevanda
-- pietanza
-- locale
-- news
-- messaggio di errore
+Durante la stesura dei casi d'uso sono stati evidenziati gli elementi di spicco, candidati a diventare oggetti del dominio.
 
 ### Considerazioni
 Il cliente è uno stakeholder, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
