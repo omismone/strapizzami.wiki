@@ -32,7 +32,7 @@
 Il dispositivo del _cliente_ richiede il _menù_.  
 Il sistema recupera le informazioni di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento).  
 Un alimento può essere: una _pizza_, una generica _pietanza_ o una _bevanda_.  
-Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato. Occorre anche conoscere la _classe_ di appartenenza della pizza, la quale, a sua volta, possiede una descrizione.  
+Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato. Occorre anche conoscere la _classe_ di appartenenza della pizza, la quale, a sua volta, possiede una descrizione. E' specificato il fatto che ogni ingrediente ha un prezzo per essere aggiunto su una pizza alla quale non apparterrebbe.  
 Per la generica pietanza: nome, descrizione e prezzo.  
 Per le bevande: nome, formato, quantità e prezzo.   
 1. __[formato breve]__  
