@@ -66,8 +66,7 @@ Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire 
 ### Considerazioni
 Il cliente è uno stakeholder, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
 Il messaggio di errore è lo scenario alternativo dei 3 casi d'uso, la sua implementazione verrà gestita in fase di sviluppo, insieme alle altre eventuali eccezioni che si verificheranno.  
-Rimangono allora: locale, news, menù, alimento, pizza, ingrediente, pietanza, bevanda.  
-E' ragionevole pensare di memorizzare questo tipo di informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione:
+E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione:
 
 ### Diagramma del dominio
 
