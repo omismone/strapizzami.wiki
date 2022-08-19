@@ -56,6 +56,7 @@ Durante la stesura dei casi d'uso sono stati evidenziati gli elementi di spicco,
 ### Considerazioni
 Il cliente è uno stakeholder, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
 Il messaggio di errore è lo scenario alternativo dei 3 casi d'uso, la sua implementazione verrà gestita in fase di sviluppo, insieme alle altre eventuali eccezioni che si verificheranno.  
+Le informazioni che riguardano il locale è presumibile che non cambino nel corso della vita di questo progetto: è quindi presa la scelta di non utilizzare, per esse, un dispositivo di persistenza diverso dal codice nel quale saranno definite.  
 E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione:
 
 ### Diagramma del dominio
