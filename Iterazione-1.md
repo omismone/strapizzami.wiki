@@ -84,6 +84,14 @@ In accordo con i [vincoli di costo](github.com/omismone/strapizzami/wiki/Iterazi
 
 ### Pagine web
 Le pagine web saranno create utilizzando i classici: _HTML_, _Css_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](getbootstrap.com) e [_jQuery_](jquery.com).  
+Esse risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
+
+### Application server
+Si sceglie di utilizzare un architettura MVC.  
+La view sarà rappresentata dalle servlet.  
+Nella parte di dominio, oltre ai [pojo](it.wikipedia.org/wiki/Plain_Old_Java_Object) degli oggetti del dominio(creati senza utilizzo di framework ORM), sarà presente un package chiamato services, contenente un [dao](it.wikipedia.org/wiki/Data_Access_Object) che intermedierà con il database.  
+Infine un controller per mettere in comunicazione la view con il dominio sottostante.
+Di seguito una rappresentazione UML di come sarà strutturato il programma:  
 
 
 ---
