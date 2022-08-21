@@ -83,7 +83,7 @@ A partire dallo [schema e/r](github.com/omismone/strapizzami/wiki/Iterazione-1#d
 In accordo con i [vincoli di costo](github.com/omismone/strapizzami/wiki/Iterazione-1#analisi-dei-costi), il database sarà ospitato sulla piattaforma [_freeSqlDatabase_](www.freesqldatabase.com/).
 
 ### Pagine web
-Le pagine web saranno create utilizzando i classici: _HTML_, _Css_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](getbootstrap.com) e [_jQuery_](jquery.com).  
+Le pagine web saranno create utilizzando i classici: _HTML_, _css_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](getbootstrap.com) e [_jQuery_](jquery.com).  
 Esse risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
 
 ### Application server
