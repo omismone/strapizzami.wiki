@@ -61,5 +61,11 @@ E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di
 
 ### Diagramma del dominio
 ![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/erCiclo1.svg)
+
+### Architettura
+La scelta risulta immediata, si sceglie un architettura client server multilivello, in particolare verrà realizzata un applicazione web.
+
+
+
 ---
 
