@@ -65,8 +65,10 @@ E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di
 ### Architettura
 La scelta risulta immediata, si sceglie un architettura client server, in particolare verrà realizzata un applicazione web.
 
-![architecture model](https://github.com/omismone/strapizzami/blob/main/doc/assets/architecture.drawio.svg)
+![architecture model](https://github.com/omismone/strapizzami/blob/main/doc/assets/architecture.drawio.svg)  
+  
+Si utilizzerà apache [_tomcat_](https://it.wikipedia.org/wiki/Apache_Tomcat) come server web contenitore delle servlet java.  
 
-Si utilizzerà apache [_tomcat_](https://it.wikipedia.org/wiki/Apache_Tomcat) come server web contenitore delle servlet java.
+
 ---
 
