@@ -65,6 +65,7 @@ E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di
 ### Architettura
 La scelta risulta immediata, si sceglie un architettura client server, in particolare verrà realizzata un applicazione web.
 
+![architecture model](https://github.com/omismone/strapizzami/blob/main/doc/assets/architecture.drawio.svg)
 
 
 ---
