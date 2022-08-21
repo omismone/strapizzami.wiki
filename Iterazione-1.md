@@ -74,7 +74,14 @@ Si utilizzerà apache [_tomcat_](https://it.wikipedia.org/wiki/Apache_Tomcat) co
 
 ## Implementazione
 Ciò che occorre implementare quindi è:  
-- Il Database, a partire dallo schema e/r di cui sopra
+- Il Database.  
+- Application server, come applicazione in java con una sua architettura.
+- Le pagine web, che verranno trasmesse al cliente dal server.
+
+## Database
+A partire dallo [schema e/r](github.com/omismone/strapizzami/wiki/Iterazione-1#diagramma-del-dominio) verrà implementato il db.  
+In accordo con i [vincoli di costo], il database sarà ospitato sulla piattaforma [_freeSqlDatabase_](https://www.freesqldatabase.com/).
+
 
 ---
 
