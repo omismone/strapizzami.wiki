@@ -46,6 +46,7 @@ Il dispositivo del cliente richiede le informazioni.
 Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un _messaggio di errore_ al cliente, specificando, se possibile, i motivi del disguido.  
 
 ![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
+
 ---
 
 ## Progettazione  
@@ -69,8 +70,13 @@ La scelta risulta immediata, si sceglie un architettura client server, in partic
   
 Si utilizzerà apache [_tomcat_](https://it.wikipedia.org/wiki/Apache_Tomcat) come server web contenitore delle servlet __java__.  
 
+---
 
-###
+## Implementazione
+Ciò che occorre implementare quindi è:  
+- Il Database, a partire dallo schema e/r di cui sopra
 
 ---
+
+
 
