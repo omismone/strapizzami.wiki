@@ -84,7 +84,7 @@ In accordo con i [vincoli di costo](github.com/omismone/strapizzami/wiki/Iterazi
 
 ### Pagine web
 Le pagine web saranno create utilizzando i classici: _HTML_, _CSS_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](getbootstrap.com) e [_jQuery_](jquery.com).  
-Esse risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
+Le pagine risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
 
 ### Application server
 Si sceglie di utilizzare un architettura MVC.  
