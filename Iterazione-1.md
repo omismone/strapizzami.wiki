@@ -30,9 +30,10 @@
 ## Analisi dei principali casi d'uso
 1. __[formato breve]__  
 Il dispositivo del _cliente_ richiede il _menù_.  
-Il sistema recupera le informazioni di ciascun [_alimento_](https://it.wikipedia.org/wiki/Alimento).  
+Il sistema recupera le informazioni di ciascun alimento.  
 Un alimento può essere: una _pizza_, una generica _pietanza_ o una _bevanda_.  
-Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato. Occorre anche conoscere la _classe_ di appartenenza della pizza, la quale, a sua volta, possiede una descrizione. E' specificato il fatto che ogni ingrediente ha un prezzo per essere aggiunto su una pizza alla quale non apparterrebbe.  
+Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato. Occorre anche conoscere la _classe_ di appartenenza della pizza e delle pietanze, la quale, a sua volta, possiede una descrizione e un grado di importanza, che la rende più visibile delle altre classi.  
+E' specificato il fatto che ogni ingrediente ha un prezzo per essere aggiunto su una pizza alla quale non apparterrebbe.  
 Per la generica pietanza: nome, descrizione e prezzo.  
 Per le bevande: nome, formato(lattina,bottiglia,vetro o brick), quantità e prezzo.   
 1. __[formato breve]__  
@@ -58,10 +59,13 @@ Durante la stesura dei casi d'uso sono stati evidenziati gli elementi di spicco,
 Il cliente è uno stakeholder, non possiede informazioni che meritano di persistere nel sistema, non sarà un oggetto del dominio.  
 Il messaggio di errore è lo scenario alternativo dei 3 casi d'uso, la sua implementazione verrà gestita in fase di sviluppo, insieme alle altre eventuali eccezioni che si verificheranno.  
 Le informazioni che riguardano il locale è presumibile che non cambino nel corso della vita di questo progetto: è quindi presa la scelta di non utilizzare, per esse, un dispositivo di persistenza diverso dal codice nel quale saranno definite.  
-E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione:
+E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione.  
 
 ### Diagramma del dominio
-![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/erCiclo1.svg)
+![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/erCiclo1.svg)  
+
+
+_Appunto_: occorre definire un ordine secondo il quale le informazioni saranno presentate ai clienti. Verrà probabilmente utilizzato il pattern _strategy_ a livello di codice, tuttavia sembra conveniente definire in anticipo un attributo aggiuntivo all'entità _classe_, utilizzato per tale scopo.  
 
 ### Architettura
 La scelta risulta immediata, si sceglie un architettura client server, in particolare verrà realizzata un applicazione web.
