@@ -6,17 +6,17 @@
 ---
 ## Analisi dei requisiti
 
-### Requisiti funzionali:
+### Requisiti funzionali  
 
 1. Il sistema deve permettere al cliente di visualizzare l'intero menù.
 1. Il sistema deve permettere al cliente di visualizzare le specifiche di consegna, gli orari e i contatti del ristorante.
 1. Il sistema deve permettere al cliente di visualizzare le news. 
 
-### Requisiti non funzionali: 
+### Requisiti non funzionali  
 
 1. Il sistema di persistenza deve essere accessibile dalla maggior parte delle tecnologie in commercio, in particolare da applicazioni web e applicazioni mobile. __Non__ deve essere necessario implementare più di 1 sistema di archiviazione dei dati.
 
-### Requisiti da prendere in considerazione in futuro:
+### Requisiti da prendere in considerazione in futuro  
 - Il sistema deve permettere al manager di pubblicare le news.
 - Il sistema deve poter inviare al cliente comunicazioni ed avvisi relativi alle news, attraverso e-mail, sms o altri tipi di notifiche.
 - Il sistema deve permettere al cliente di richiedere la prenotazione di un tavolo.
