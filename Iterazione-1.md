@@ -78,23 +78,23 @@ Ciò che occorre implementare:
 - Application server, come applicazione in java con una sua architettura.
 - Le pagine web, che verranno trasmesse al cliente dal server.
 
-Il server verrà eseguito in una VM sulla GoogleCloudPlatform. Come da vincoli si è fatto il possibile per utilizzare il [servizio gratuito](cloud.google.com/free/docs/free-cloud-features?hl=it#free-tier) offerto da Google.  
+Il server verrà eseguito in una VM sulla GoogleCloudPlatform. Come da vincoli si è fatto il possibile per utilizzare il [servizio gratuito](https://cloud.google.com/free/docs/free-cloud-features?hl=it#free-tier) offerto da Google.  
 Sulla macchina è stato installato Ubuntu 20.04. Il suo indirizzo IPv4 _(statico)_ è __104.154.56.34__.  
 E' possibile connettersi alla VM solo tramite ssh, l'autenticazione è verificata tramite una coppia di chiavi ssh generata in fase di creazione della macchina.  
 User al quale connettersi: _strapizzami-user@104.154.56.34_.
 
 ### Database
-A partire dallo [schema e/r](github.com/omismone/strapizzami/wiki/Iterazione-1#diagramma-del-dominio) verrà implementato il db.  
-In accordo con i [vincoli di costo](github.com/omismone/strapizzami/wiki/Iterazione-1#analisi-dei-costi), il database sarà ospitato sulla piattaforma [_freeSqlDatabase_](www.freesqldatabase.com/). Si sceglie di non istanziare un database in locale nel server per risparmiare sulle risorse di calcolo, che, essendo vincolate al piano gratuito, non offrono grandi prestazioni.
+A partire dallo [schema e/r](https://github.com/omismone/strapizzami/wiki/Iterazione-1#diagramma-del-dominio) verrà implementato il db.  
+In accordo con i [vincoli di costo](https://github.com/omismone/strapizzami/wiki/Iterazione-1#analisi-dei-costi), il database sarà ospitato sulla piattaforma [_freeSqlDatabase_](https://www.freesqldatabase.com/). Si sceglie di non istanziare un database in locale nel server per risparmiare sulle risorse di calcolo, che, essendo vincolate al piano gratuito, non offrono grandi prestazioni.
 
 ### Pagine web
-Le pagine web saranno create utilizzando i classici: _HTML_, _CSS_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](getbootstrap.com) e [_jQuery_](jquery.com).  
+Le pagine web saranno create utilizzando i classici: _HTML_, _CSS_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](https://getbootstrap.com) e [_jQuery_](https://jquery.com).  
 Le pagine risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
 
 ### Application server
 Si sceglie di utilizzare un architettura MVC.  
 La view sarà rappresentata dalle servlet.  
-Nella parte di dominio, oltre ai [pojo](it.wikipedia.org/wiki/Plain_Old_Java_Object) degli oggetti del dominio(creati senza utilizzo di framework ORM), sarà presente un package chiamato services, contenente un [dao](it.wikipedia.org/wiki/Data_Access_Object) che intermedierà con il database.  
+Nella parte di dominio, oltre ai [pojo](https://it.wikipedia.org/wiki/Plain_Old_Java_Object) degli oggetti del dominio(creati senza utilizzo di framework ORM), sarà presente un package chiamato services, contenente un [dao](https://it.wikipedia.org/wiki/Data_Access_Object) che intermedierà con il database.  
 Infine un controller per mettere in comunicazione la view con il dominio sottostante.
 Di seguito una rappresentazione UML di come sarà strutturato il programma.  
 
