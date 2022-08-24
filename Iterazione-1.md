@@ -35,7 +35,7 @@ Un alimento può essere: una _pizza_, una generica _pietanza_ o una _bevanda_.
 Per una pizza occorre specificare: nome, prezzi dei vari formati, ingredienti. Di ogni _ingrediente_ occorre sapere se è stato surgelato. Occorre anche conoscere la _classe_ di appartenenza della pizza e delle pietanze, la quale, a sua volta, possiede una descrizione e un grado di importanza, che la rende più visibile delle altre classi.  
 E' specificato il fatto che ogni ingrediente ha un prezzo per essere aggiunto su una pizza alla quale non apparterrebbe.  
 Per la generica pietanza: nome, descrizione e prezzo.  
-Per le bevande: nome, formato(lattina,bottiglia,vetro o brick), quantità e prezzo.   
+Per le bevande: nome, formato(lattina, bottiglia, vetro o brick), quantità e prezzo.   
 1. __[formato breve]__  
 Il dispositivo del cliente richiede le informazioni del _locale_.  
 Il sistema recupera le informazioni e restituisce: orario, costi di consegna, numero di telefono e indirizzo.
@@ -98,9 +98,9 @@ Le pagine risiederanno nello stesso package dell'application server, in quanto e
 ### Application server
 Si sceglie di utilizzare un architettura MVC.  
 La view sarà rappresentata dalle servlet.  
-Nella parte di dominio, oltre ai [pojo](https://it.wikipedia.org/wiki/Plain_Old_Java_Object) degli oggetti del dominio(creati senza utilizzo di framework ORM), sarà presente un package chiamato services, contenente un [dao](https://it.wikipedia.org/wiki/Data_Access_Object) che intermedierà con il database.  
+Nella parte di dominio, oltre ai [pojo](https://it.wikipedia.org/wiki/Plain_Old_Java_Object) degli oggetti del dominio(creati senza utilizzo di framework ORM), sarà presente un package chiamato services, contenente dei [dao](https://it.wikipedia.org/wiki/Data_Access_Object) che intermedieranno con il database.  
 Infine un controller per mettere in comunicazione la view con il dominio sottostante.
-Di seguito una rappresentazione UML di come sarà strutturato il programma.  
+Di seguito una rappresentazione UML di come sarà strutturato il programma. (sono stati aggiunti i colori per migliorare la leggibilità)  
 
 ![project model](https://github.com/omismone/strapizzami/blob/main/doc/assets/projectModelCiclo1.drawio.svg)
 
