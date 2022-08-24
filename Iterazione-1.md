@@ -102,6 +102,7 @@ Nella parte di dominio, oltre ai [pojo](https://it.wikipedia.org/wiki/Plain_Old_
 Infine un controller per mettere in comunicazione la view con il dominio sottostante.
 Di seguito una rappresentazione UML di come sarà strutturato il programma.  
 
+![project model](https://github.com/omismone/strapizzami/blob/main/doc/assets/projectModelCiclo1.drawio.svg)
 
 ---
 
