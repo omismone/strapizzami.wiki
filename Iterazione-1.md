@@ -1,7 +1,8 @@
 ---
 ## Analisi dei costi
 ⏳ Non sono previsti vincoli di tempo per lo sviluppo del progetto.  
-💰 Non è inizialmente previsto un budget in termini di denaro, per questo motivo si dovrà optare per soluzioni _free_ rispetto ad altre _a pagamento_.  
+💰 Non è inizialmente previsto un budget in termini di denaro, per questo motivo si dovrà optare per soluzioni _free_ rispetto ad altre _a pagamento_.
+ _[edit: sono stati stanziati i soldi per l'acquisto di un dominio!]_  
 
 ---
 ## Analisi dei requisiti
@@ -89,10 +90,10 @@ User al quale connettersi: _strapizzami-user@104.154.56.34_.
 
 ### Database
 A partire dallo [schema e/r](https://github.com/omismone/strapizzami/wiki/Iterazione-1#diagramma-del-dominio) verrà implementato il db.  
-In accordo con i [vincoli di costo](https://github.com/omismone/strapizzami/wiki/Iterazione-1#analisi-dei-costi), il database sarà ospitato sulla piattaforma [_freeSqlDatabase_](https://www.freesqldatabase.com/). Si sceglie di non istanziare un database in locale nel server per risparmiare sulle risorse di calcolo, che, essendo vincolate al piano gratuito, non offrono grandi prestazioni.
+In accordo con i [vincoli di costo](https://github.com/omismone/strapizzami/wiki/Iterazione-1#analisi-dei-costi), il database sarà ospitato sulla stessa vm del server. Verrà creata un istanza di mysql server. Il server accederà a quest'ultima in locale.
 
 ### Pagine web
-Le pagine web saranno create utilizzando i classici: _HTML_, _CSS_ e _Javascript_. Verrà fatto uso di librerie, quali: [_bootstrap_](https://getbootstrap.com) e [_jQuery_](https://jquery.com).  
+Le pagine web saranno create utilizzando i classici: _HTML_, _CSS_ e _Javascript_. Verrà fatto uso di librerie, come [_bootstrap_](https://getbootstrap.com).  
 Le pagine risiederanno nello stesso package dell'application server, in quanto esso si occuperà della loro presentazione.
 
 ### Application server
