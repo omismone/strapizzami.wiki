@@ -2,7 +2,7 @@
 ## Analisi dei costi
 ⏳ Non sono previsti vincoli di tempo per lo sviluppo del progetto.  
 💰 Non è inizialmente previsto un budget in termini di denaro, per questo motivo si dovrà optare per soluzioni _free_ rispetto ad altre _a pagamento_.
- _[edit: sono stati stanziati i soldi per l'acquisto di un dominio!]_  
+ _[edit: sono stati stanziati i fondi per l'acquisto di un dominio!]_  
 
 ---
 ## Analisi dei requisiti
