@@ -109,6 +109,17 @@ Di seguito una rappresentazione UML di come sarà strutturato il programma. (son
 
 ![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1implementation.drawio.svg)
 
+## Test
+Tutti i test sono stati effettuati con una classe temporanea contenente un main, essa è stata rimossa al momento del rilascio.
+
+## Rilascio
+L'applicazione è stata rilasciata al pubblico ed è raggiungibile al sito _[pizzeriastrapizzami.com](http://pizzeriastrapizzami.com)_ .    
+
+note:  
+occorre procurarsi una certificazione ssl in modo da garantire la navigazione tramite _https_, consigliato [_let's encrypt_](https://letsencrypt.org/it/);  
+la porta 3306 di mysql-server è chiusa all'esterno, per il momento è possibile accedere al db solamente in modo manuale(ssh su gcp) o tramite hermes;  
+il deploy avviene nella cartella radice, tramite tomcat alla pagina _/manager_ mediante file war. per ragioni di sicurezza esso non è pubblicato insieme al resto del codice; 
+
 ---
 
 
