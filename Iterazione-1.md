@@ -84,9 +84,8 @@ Ciò che occorre implementare:
 - Le pagine web, che verranno trasmesse al cliente dal server.
 
 Il server verrà eseguito in una VM sulla GoogleCloudPlatform. Come da vincoli si è fatto il possibile per utilizzare il [servizio gratuito](https://cloud.google.com/free/docs/free-cloud-features?hl=it#free-tier) offerto da Google.  
-Sulla macchina è stato installato Ubuntu 20.04. Il suo indirizzo IPv4 _(statico)_ è __104.154.56.34__.  
+Sulla macchina è stato installato Ubuntu 20.04. Il suo indirizzo IPv4 _(statico)_ è __34.134.83.29__.  
 E' possibile connettersi alla VM solo tramite ssh, l'autenticazione è verificata tramite una coppia di chiavi ssh generata in fase di creazione della macchina.  
-User al quale connettersi: _strapizzami-user@104.154.56.34_.
 
 ### Database
 A partire dallo [schema e/r](https://github.com/omismone/strapizzami/wiki/Iterazione-1#diagramma-del-dominio) verrà implementato il db.  
