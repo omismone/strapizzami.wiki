@@ -23,12 +23,10 @@
 - Il sistema deve permettere al cliente di richiedere la prenotazione di un tavolo.
 - Il sistema deve permettere al manager di confermare la prenotazione.
 
----
-## Stakeholders
+### Stakeholders
 ![stakeholders illustration](https://github.com/omismone/strapizzami/blob/main/doc/assets/1stakeholders.svg)
 
----
-## Analisi dei principali casi d'uso
+### Analisi dei casi d'uso
 1. __[formato breve]__  
 Il dispositivo del _cliente_ richiede il _menù_.  
 Il sistema recupera le informazioni di ciascun alimento.  
