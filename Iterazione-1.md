@@ -25,7 +25,7 @@
 
 ---
 ## Stakeholders
-![stakeholders illustration](https://github.com/omismone/strapizzami/blob/main/doc/assets/stakeholdersCiclo1.svg)
+![stakeholders illustration](https://github.com/omismone/strapizzami/blob/main/doc/assets/1stakeholders.svg)
 
 ---
 ## Analisi dei principali casi d'uso
@@ -47,7 +47,7 @@ Il sistema recupera le informazioni e le restituisce: presumibilmente immagini e
 Il dispositivo del cliente richiede le informazioni.  
 Il sistema non riesce a recuperare le informazioni. Esso deve allora restituire un _messaggio di errore_ al cliente, specificando, se possibile, i motivi del disguido.  
 
-![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/useCasesCiclo1.svg)
+![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/1useCases.svg)
 
 ---
 
@@ -63,7 +63,7 @@ Le informazioni che riguardano il locale è presumibile che non cambino nel cors
 E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di dati__. Di seguito una possibile implementazione del diagramma Entità-Relazione.  
 
 ### Diagramma del dominio
-![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/erCiclo1.svg)  
+![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1er.svg)  
 
 
 _Appunto_: occorre definire un ordine secondo il quale le informazioni saranno presentate ai clienti. Verrà probabilmente utilizzato il pattern _strategy_ a livello di codice, tuttavia sembra conveniente definire in anticipo un attributo aggiuntivo all'entità _classe_, utilizzato per tale scopo.  
@@ -71,7 +71,7 @@ _Appunto_: occorre definire un ordine secondo il quale le informazioni saranno p
 ### Architettura
 La scelta risulta immediata, si sceglie un architettura client server, in particolare verrà realizzata un applicazione web.
 
-![architecture model](https://github.com/omismone/strapizzami/blob/main/doc/assets/architecture.drawio.svg)  
+![architecture model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1architecture.drawio.svg)  
   
 Si utilizzerà apache [_tomcat_](https://it.wikipedia.org/wiki/Apache_Tomcat) come server web contenitore delle servlet __java__.  
 
@@ -102,12 +102,12 @@ Nella parte di dominio, oltre ai [pojo](https://it.wikipedia.org/wiki/Plain_Old_
 Infine un controller per mettere in comunicazione la view con il dominio sottostante.
 Di seguito una rappresentazione UML di come sarà strutturato il programma. (sono stati aggiunti i colori per migliorare la leggibilità)  
 
-![project model](https://github.com/omismone/strapizzami/blob/main/doc/assets/projectModelCiclo1.drawio.svg)
+![project model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1projectModel.drawio.svg)
 
 
 ### Modello dell'implementazione
 
-![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/implementation1.drawio.svg)
+![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1implementation.drawio.svg)
 
 ---
 
