@@ -104,6 +104,11 @@ Di seguito una rappresentazione UML di come sarà strutturato il programma. (son
 
 ![project model](https://github.com/omismone/strapizzami/blob/main/doc/assets/projectModelCiclo1.drawio.svg)
 
+
+### Modello dell'implementazione
+
+![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/implementation1.drawio.svg)
+
 ---
 
 
