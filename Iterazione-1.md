@@ -107,8 +107,12 @@ Di seguito una rappresentazione UML di come sarà strutturato il programma. (son
 
 ![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1implementation.drawio.svg)
 
+---
+
 ## Test
 Tutti i test sono stati effettuati con una classe temporanea contenente un main, essa è stata rimossa al momento del rilascio.
+
+---
 
 ## Rilascio
 L'applicazione è stata rilasciata al pubblico ed è raggiungibile al sito _[pizzeriastrapizzami.com](http://pizzeriastrapizzami.com)_ .    
