@@ -1,7 +1,7 @@
 ---
 ## Analisi dei costi
 ⏳ Non sono previsti vincoli di tempo per lo sviluppo di questa iterazione.  
-💰 Non è previsto un budget aggiuntivo.
+💰 Non è previsto budget aggiuntivo.
 
 ---
 ## Analisi dei requisiti
@@ -28,14 +28,36 @@ Il gestore accede e sostituisce la pizza della settimana, inserendone una nuova.
 4. __[formato breve]__  
 Il gestore accede e visualizza l'elenco delle pizze della settimana passate.
 
+![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/2useCases.svg)
 ---
 
 ## Progettazione  
- 
+### Modello del dominio  
+Il modello del dominio rimane invariato, le uniche aggiunte sono le credenziali del gestore e l'attributo visibilità delle pizze (per rendere invisibili le pizze delle settimane passate).  
+
+### Considerazioni  
+Occorre gestire l'autenticazione del gestore, verrà implementato un sistema di login, tuttavia non si prevede di implementare un sistema per la registrazione degli utenti: le credenziali dei gestori saranno inserite manualmente nel sistema di archiviazione dei dati.  
+Le credenziali di accesso saranno inserite nel database dell'applicazione.  
+
+### Diagramma del dominio  
+![e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/2er.svg)
+
+### Architettura  
+L'architettura rimane invariata.  
+
+![architecture](https://github.com/omismone/strapizzami/blob/main/doc/assets/1architecture.drawio.svg)
 ---
 
-## Implementazione
- 
+## Implementazione  
+Aggiunte:  
+1. __gestore__ all'interno del db.
+1. pagina di login (servlet/jsp).
+1. pagina del gestore (servlet).
+
+Modifiche:
+1. attributo _visibilità_ all'entità __pizza__ nel db (default deve essere true).
+1. footer delle pagine: aggiunta del link alla pagina di login dei gestori.
+
 ---
 
 ## Test
