@@ -20,8 +20,13 @@ Nuovo stakeholder individuato: __gestore__.
  
 ### Analisi dei casi d'uso  
 1. __[formato breve]__  
-Il gestore accede alla pagina riservata, egli visualizza la lista delle pietanze, e decide, verosimilmente tramite un bottone, se eliminare la pietanza dal menù. Viene chiesta duplice conferma in quanto il processo è irreversibile.
-
+Il gestore accede alla pagina riservata e visualizza la lista delle pietanze.  
+2. __[formato breve]__  
+Il gestore accede alla pagina riservata, visualizza la lista delle pietanze e decide di eliminarne delle voci.
+3. __[formato breve]__  
+Il gestore accede e sostituisce la pizza della settimana, inserendone una nuova.
+4. __[formato breve]__  
+Il gestore accede e visualizza l'elenco delle pizze della settimana passate.
 
 ---
 
