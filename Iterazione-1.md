@@ -110,7 +110,7 @@ Di seguito una rappresentazione UML di come sarà strutturato il programma. (son
 ---
 
 ## Test
-Tutti i test sono stati effettuati con una classe temporanea contenente un main, essa è stata rimossa al momento del rilascio.
+Tutti i test sono stati effettuati con una classe temporanea contenente un main, essa è stata rimossa al momento del rilascio. E' inoltre stata utilizzata un' istanza locale di tomcat.
 
 ---
 
