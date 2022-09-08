@@ -63,9 +63,6 @@ E' ragionevole pensare di memorizzare le rimanenti informazioni in una __base di
 ### Diagramma del dominio
 ![domain e/r model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1er.svg)  
 
-
-_Appunto_: occorre definire un ordine secondo il quale le informazioni saranno presentate ai clienti. Verrà probabilmente utilizzato il pattern _strategy_ a livello di codice, tuttavia sembra conveniente definire in anticipo un attributo aggiuntivo all'entità _classe_, utilizzato per tale scopo.  
-
 ### Architettura
 La scelta risulta immediata, si sceglie un architettura client server, in particolare verrà realizzata un applicazione web.
 
