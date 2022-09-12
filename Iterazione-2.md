@@ -7,7 +7,6 @@
 ## Analisi dei requisiti
 
 ### Requisiti funzionali  
-1. Il sistema deve permettere al gestore di visualizzare l'intero menu, permettendogli di eliminare le voci.
 1. Il sistema deve permettere al gestore di sostituire la pizza della settimana -> essa è una pizza come le altre, inserita però nella classe _pizza della settimana_, quando inserita quella nuova la vecchia deve scomparire, rimanendo però archiviata.
 1. Il sistema deve permettere al gestore la visualizzazione delle pizze della settimana delle settimane precedenti.
  
@@ -20,12 +19,8 @@ Nuovo stakeholder individuato: __gestore__.
  
 ### Analisi dei casi d'uso  
 1. __[formato breve]__  
-Il gestore accede alla pagina riservata e visualizza la lista delle pietanze.  
-2. __[formato breve]__  
-Il gestore accede alla pagina riservata, visualizza la lista delle pietanze e decide di eliminarne delle voci.
-3. __[formato breve]__  
 Il gestore accede e sostituisce la pizza della settimana, inserendone una nuova.
-4. __[formato breve]__  
+2. __[formato breve]__  
 Il gestore accede e visualizza l'elenco delle pizze della settimana passate.
 
 ![use cases diagram](https://github.com/omismone/strapizzami/blob/main/doc/assets/2useCases.svg)
@@ -57,6 +52,21 @@ Aggiunte:
 Modifiche:
 1. attributo _visibilità_ all'entità __pizza__ nel db (default deve essere true).
 1. footer delle pagine: aggiunta del link alla pagina di login dei gestori.
+
+
+### Database
+Il database viene modificato come descritto dal diagramma e/r sopra.
+
+### Pagine web
+Vengono aggiunte le pagine di login e amministrazione.
+
+### Application server aggiornato
+
+![](https://github.com/omismone/strapizzami/raw/main/doc/assets/2projectModel.drawio.svg)
+
+Il modello dell'implementazione rimane invariato.
+
+![architecture model](https://github.com/omismone/strapizzami/raw/main/doc/assets/1implementation.drawio.svg)
 
 ---
 
