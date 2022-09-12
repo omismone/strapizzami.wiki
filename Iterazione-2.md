@@ -7,7 +7,7 @@
 ## Analisi dei requisiti
 
 ### Requisiti funzionali  
-1. Il sistema deve permettere al gestore di sostituire la pizza della settimana -> essa è una pizza come le altre, inserita però nella classe _pizza della settimana_, quando inserita quella nuova la vecchia deve scomparire, rimanendo però archiviata.
+1. Il sistema deve permettere al gestore di sostituire la pizza della settimana -> essa è una pizza come le altre, appartiene alla classe _pizza della settimana_ e ha un solo formato, quello normale, quando inserita quella nuova la vecchia deve scomparire, rimanendo però archiviata.
 1. Il sistema deve permettere al gestore la visualizzazione delle pizze della settimana delle settimane precedenti.
  
 ### Requisiti non funzionali  
