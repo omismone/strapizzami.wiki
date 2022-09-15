@@ -46,8 +46,8 @@ L'architettura rimane invariata.
 ## Implementazione  
 Aggiunte:  
 1. __gestore__ all'interno del db.
-1. pagina di login (servlet + jsp).
-1. pagina di amministrazione (servlet + jsp).
+1. pagina di login.
+1. pagina di amministrazione.
 
 Modifiche:
 1. attributo _visibilità_ all'entità __pizza__ nel db (default deve essere true).
@@ -58,7 +58,7 @@ Modifiche:
 Il database viene modificato come descritto dal diagramma e/r.
 
 ### Pagine web
-Vengono aggiunte le jsp di login e amministrazione, nessuna pagina statica aggiunta, modificato il footer di quelle esistenti.
+Vengono aggiunte le servlet di login e amministrazione, nessuna pagina statica aggiunta, modificato il footer di quelle esistenti.
 
 ### Application server aggiornato
 
