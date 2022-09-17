@@ -70,12 +70,13 @@ Il modello dell'implementazione rimane invariato.
 
 ---
 
-## Test
+## Test  
+test effettuati in locale.
  
 ---
 
-## Rilascio
-  
+## Rilascio  
+nessuna nota sul rilascio.
 
 ---
 
