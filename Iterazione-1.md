@@ -102,6 +102,8 @@ Di seguito una rappresentazione UML di come sarà strutturato il programma. (son
 
 ### Modello dell'implementazione
 
+_attenzione: indirizzo ip non aggiornato_
+
 ![implementation model](https://github.com/omismone/strapizzami/blob/main/doc/assets/1implementation.drawio.svg)
 
 ---
