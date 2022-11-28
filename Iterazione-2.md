@@ -66,6 +66,8 @@ Vengono aggiunte le servlet di login e amministrazione, nessuna pagina statica a
 
 Il modello dell'implementazione rimane invariato.
 
+_attenzione: indirizzo ip non aggiornato_
+
 ![architecture model](https://github.com/omismone/strapizzami/raw/main/doc/assets/1implementation.drawio.svg)
 
 ---
